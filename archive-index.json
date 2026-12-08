@@ -242,10 +242,11 @@
       "group": "new",
       "category": "工具",
       "status_zh": "仅取到原帖媒体",
-      "media_status": "partial_github",
-      "media_reason": "部分视频超过 GitHub 100MB，原件仅在本机 media/large-skipped/",
+      "media_status": "split_parts_github",
+      "media_reason": "原视频超过 GitHub 单文件 100MB，按字节切成 2 个分段存放在 media/parts/，按顺序拼接可还原原视频（还原后 sha256 与原文件名一致）",
       "media_local": [
-        "media/files/99f259395b258443c96f2d52d88afb2d2533ae21df0e03ec22704933e7198a52.mp4"
+        "media/parts/cd76341e9b51dc1d154633906fb84aeaa88776345cba7b9508e7a25ad344adea.bin",
+        "media/parts/76ada7f9eceb937bb21d460a8ad6849ead4c4eba7ab5bbe40111f849e3180b93.bin"
       ],
       "source_archives": [],
       "web_captures": [],
@@ -322,10 +323,11 @@
       "group": "new",
       "category": "其他视觉",
       "status_zh": "仅取到原帖媒体",
-      "media_status": "partial_github",
-      "media_reason": "部分视频超过 GitHub 100MB，原件仅在本机 media/large-skipped/",
+      "media_status": "split_parts_github",
+      "media_reason": "原视频超过 GitHub 单文件 100MB，按字节切成 2 个分段存放在 media/parts/，按顺序拼接可还原原视频（还原后 sha256 与原文件名一致）",
       "media_local": [
-        "media/files/f588f8ef20dace02b9e3641320170e2bb69f9f658ef91b409868c5a57f4ccb3a.mp4"
+        "media/parts/7dbf2764f545af587981d41c2d2600aa447ef6ad142dc406869518a5221f3109.bin",
+        "media/parts/7973005e171721b5076d7756f2032e3dbb91732eff5cdbe60581856a96d87cff.bin"
       ],
       "source_archives": [],
       "web_captures": [],
@@ -1543,10 +1545,11 @@
       "group": "new",
       "category": "视频／3D",
       "status_zh": "仅取到原帖媒体",
-      "media_status": "partial_github",
-      "media_reason": "部分视频超过 GitHub 100MB，原件仅在本机 media/large-skipped/",
+      "media_status": "split_parts_github",
+      "media_reason": "原视频超过 GitHub 单文件 100MB，按字节切成 2 个分段存放在 media/parts/，按顺序拼接可还原原视频（还原后 sha256 与原文件名一致）",
       "media_local": [
-        "media/files/79f9a88aad6a4a884bb08f2207348ac38a65a6d90779f91adffebd2d7a64d7b7.mp4"
+        "media/parts/66edbbcff95b0185dcb6f89b0b9526235f2a2996efc005f2efd4defa4541ebf9.bin",
+        "media/parts/5126b895b84a18fce8e9a0a484112f5fe523ef7898c62f3969a8efd1a8f52c59.bin"
       ],
       "source_archives": [],
       "web_captures": [],

@@ -231,7 +231,7 @@
     "duration_s": null
   },
   "99f259395b258443c96f2d52d88afb2d2533ae21df0e03ec22704933e7198a52": {
-    "path": "media/files/99f259395b258443c96f2d52d88afb2d2533ae21df0e03ec22704933e7198a52.mp4",
+    "path": "media/parts/cd76341e9b51dc1d154633906fb84aeaa88776345cba7b9508e7a25ad344adea.bin",
     "bytes": 109675161,
     "sha256": "99f259395b258443c96f2d52d88afb2d2533ae21df0e03ec22704933e7198a52",
     "kind": "video",
@@ -239,7 +239,14 @@
     "source_url": "https://video.twimg.com/amplify_video/2130343944542208000/vid/avc1/3836x2160/dxRL1CBj1ahkp-aO.mp4?tag=29",
     "width": 3836,
     "height": 2160,
-    "duration_s": 76.0
+    "duration_s": 76.0,
+    "github_storage": "split_parts",
+    "parts": [
+      "media/parts/cd76341e9b51dc1d154633906fb84aeaa88776345cba7b9508e7a25ad344adea.bin",
+      "media/parts/76ada7f9eceb937bb21d460a8ad6849ead4c4eba7ab5bbe40111f849e3180b93.bin"
+    ],
+    "restore_command": "cat media/parts/cd76341e9b51dc1d154633906fb84aeaa88776345cba7b9508e7a25ad344adea.bin media/parts/76ada7f9eceb937bb21d460a8ad6849ead4c4eba7ab5bbe40111f849e3180b93.bin > 99f259395b258443c96f2d52d88afb2d2533ae21df0e03ec22704933e7198a52.mp4",
+    "local_original_path": "media/large-skipped/99f259395b258443c96f2d52d88afb2d2533ae21df0e03ec22704933e7198a52.mp4"
   },
   "107d09fe50b8b3b119042e0519a698fe2d10f2b3b0f136c2b45d69c47c4cc1d4": {
     "path": "media/files/107d09fe50b8b3b119042e0519a698fe2d10f2b3b0f136c2b45d69c47c4cc1d4.mp4",
@@ -275,7 +282,7 @@
     "duration_s": 45.077
   },
   "f588f8ef20dace02b9e3641320170e2bb69f9f658ef91b409868c5a57f4ccb3a": {
-    "path": "media/files/f588f8ef20dace02b9e3641320170e2bb69f9f658ef91b409868c5a57f4ccb3a.mp4",
+    "path": "media/parts/7dbf2764f545af587981d41c2d2600aa447ef6ad142dc406869518a5221f3109.bin",
     "bytes": 129671770,
     "sha256": "f588f8ef20dace02b9e3641320170e2bb69f9f658ef91b409868c5a57f4ccb3a",
     "kind": "video",
@@ -283,7 +290,14 @@
     "source_url": "https://video.twimg.com/amplify_video/2130408126025191424/vid/avc1/3596x2160/H7tSjAl2Pe3Ji1sg.mp4?tag=29",
     "width": 3596,
     "height": 2160,
-    "duration_s": 180.162
+    "duration_s": 180.162,
+    "github_storage": "split_parts",
+    "parts": [
+      "media/parts/7dbf2764f545af587981d41c2d2600aa447ef6ad142dc406869518a5221f3109.bin",
+      "media/parts/7973005e171721b5076d7756f2032e3dbb91732eff5cdbe60581856a96d87cff.bin"
+    ],
+    "restore_command": "cat media/parts/7dbf2764f545af587981d41c2d2600aa447ef6ad142dc406869518a5221f3109.bin media/parts/7973005e171721b5076d7756f2032e3dbb91732eff5cdbe60581856a96d87cff.bin > f588f8ef20dace02b9e3641320170e2bb69f9f658ef91b409868c5a57f4ccb3a.mp4",
+    "local_original_path": "media/large-skipped/f588f8ef20dace02b9e3641320170e2bb69f9f658ef91b409868c5a57f4ccb3a.mp4"
   },
   "2f146a8b79664108b2ccd24433b3f8ba10c21188710755ca8b436f877cb35f9b": {
     "path": "media/files/2f146a8b79664108b2ccd24433b3f8ba10c21188710755ca8b436f877cb35f9b.jpg",
@@ -1144,7 +1158,7 @@
     "duration_s": null
   },
   "79f9a88aad6a4a884bb08f2207348ac38a65a6d90779f91adffebd2d7a64d7b7": {
-    "path": "media/files/79f9a88aad6a4a884bb08f2207348ac38a65a6d90779f91adffebd2d7a64d7b7.mp4",
+    "path": "media/parts/66edbbcff95b0185dcb6f89b0b9526235f2a2996efc005f2efd4defa4541ebf9.bin",
     "bytes": 118675135,
     "sha256": "79f9a88aad6a4a884bb08f2207348ac38a65a6d90779f91adffebd2d7a64d7b7",
     "kind": "video",
@@ -1152,7 +1166,14 @@
     "source_url": "https://video.twimg.com/amplify_video/2130432679179137024/vid/avc1/3840x2160/QCkmfZ4aU9t3BNz5.mp4?tag=29",
     "width": 3840,
     "height": 2160,
-    "duration_s": 34.923
+    "duration_s": 34.923,
+    "github_storage": "split_parts",
+    "parts": [
+      "media/parts/66edbbcff95b0185dcb6f89b0b9526235f2a2996efc005f2efd4defa4541ebf9.bin",
+      "media/parts/5126b895b84a18fce8e9a0a484112f5fe523ef7898c62f3969a8efd1a8f52c59.bin"
+    ],
+    "restore_command": "cat media/parts/66edbbcff95b0185dcb6f89b0b9526235f2a2996efc005f2efd4defa4541ebf9.bin media/parts/5126b895b84a18fce8e9a0a484112f5fe523ef7898c62f3969a8efd1a8f52c59.bin > 79f9a88aad6a4a884bb08f2207348ac38a65a6d90779f91adffebd2d7a64d7b7.mp4",
+    "local_original_path": "media/large-skipped/79f9a88aad6a4a884bb08f2207348ac38a65a6d90779f91adffebd2d7a64d7b7.mp4"
   },
   "13e74005ea94705af3576a0e764b8f58c2e59be1bba792eed3aa72e55bdf1e5b": {
     "path": "media/files/13e74005ea94705af3576a0e764b8f58c2e59be1bba792eed3aa72e55bdf1e5b.mp4",

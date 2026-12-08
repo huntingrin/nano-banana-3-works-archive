@@ -124,8 +124,14 @@ Nano Banana 3 是真实存在的 Google／Gemini 图像模型，于 **2026-12-08
 
 ### GitHub 推送说明
 
-以下原视频超过 GitHub 单文件约 100MB 限制，未纳入 git 仓库，仅保留在本机目录 `media/large-skipped/`：
+GitHub 不允许单个文件超过 100MB。以下 3 个原视频超过了这个限制：
 
-- `79f9a88aad6a4a884bb08f2207348ac38a65a6d90779f91adffebd2d7a64d7b7.mp4`（约 113.2 MB）
-- `99f259395b258443c96f2d52d88afb2d2533ae21df0e03ec22704933e7198a52.mp4`（约 104.6 MB）
-- `f588f8ef20dace02b9e3641320170e2bb69f9f658ef91b409868c5a57f4ccb3a.mp4`（约 123.7 MB）
+- `99f259395b258443c96f2d52d88afb2d2533ae21df0e03ec22704933e7198a52.mp4`（109,675,161 字节，约 104.6 MB）
+- `79f9a88aad6a4a884bb08f2207348ac38a65a6d90779f91adffebd2d7a64d7b7.mp4`（118,675,135 字节，约 113.2 MB）
+- `f588f8ef20dace02b9e3641320170e2bb69f9f658ef91b409868c5a57f4ccb3a.mp4`（129,671,770 字节，约 123.7 MB）
+
+参照仓库 `huntingrin/opus56-works-archive` 的做法：它没有使用 Git LFS（仓库里没有 `.gitattributes`），也没有 GitHub Release；它的全部历史里最大的单个文件是 91.3 MB，没有超过 100MB 的文件。它把约 1.4 GB 的内容拆成 14 个互不相连的「transfer batch」提交分别推送，再用一次合并提交（`f32325d5`，14 个父提交）合到一起。这种分批只能解决「一次推送太大」的问题，解决不了「单个文件超过 100MB」。
+
+因此这 3 个视频按字节切成每段不超过 90 MiB（94,371,840 字节）的 2 个分段，放在 `media/parts/`，作为普通 git 文件提交。分段按顺序拼接即可还原原视频，还原后的 sha256 与原文件名一致（已本地核对）。还原命令和分段对照表见 `media/parts/README.md`。`ARCHIVE.md`、`archive-index.json`、`media/index.json` 中这 3 条的链接已改为指向对应的两个分段。
+
+完整原视频仍保留在本机 `media/large-skipped/`，该目录不纳入 git。
