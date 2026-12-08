@@ -1,0 +1,11 @@
+.DS_Store
+_work/
+opencode-run.log
+curated.json
+download_manifest.json
+download_results.json
+missing_manifest.json
+nb3-final.json
+nb3-excluded.json
+media/large-skipped/
+*.log
